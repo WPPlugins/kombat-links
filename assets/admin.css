@@ -1,0 +1,393 @@
+/* Smart Linker - Admin Styles */
+
+.kmbtl-admin-wrap {
+	max-width: 1100px;
+}
+
+.kmbtl-subtitle {
+	font-size: 14px;
+	color: #666;
+	margin-top: -10px;
+	margin-bottom: 30px;
+}
+
+/* Stats */
+.kmbtl-stats {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 20px;
+	margin-bottom: 30px;
+}
+
+.kmbtl-stat-box {
+	background: #fff;
+	padding: 20px;
+	border: 1px solid #ddd;
+	border-radius: 8px;
+	text-align: center;
+}
+
+.kmbtl-stat-value {
+	font-size: 32px;
+	font-weight: 700;
+	color: #2271b1;
+	margin-bottom: 5px;
+}
+
+.kmbtl-stat-label {
+	font-size: 12px;
+	color: #666;
+	text-transform: uppercase;
+	letter-spacing: .5px;
+}
+
+/* Cards */
+.kmbtl-card {
+	background: #fff;
+	padding: 28px 30px;
+	margin-bottom: 20px;
+	border: 1px solid #ddd;
+	border-radius: 8px;
+}
+
+.kmbtl-card h2 {
+	margin-top: 0;
+	padding-bottom: 14px;
+	border-bottom: 2px solid #f0f0f0;
+	font-size: 15px;
+}
+
+/* Add-rule form */
+.kmbtl-form-row {
+	display: flex;
+	gap: 15px;
+	align-items: flex-start;
+	flex-wrap: wrap;
+}
+
+.kmbtl-form-group {
+	flex: 1;
+	min-width: 160px;
+}
+
+.kmbtl-form-group--keyword { flex: 2; }
+.kmbtl-form-group--target  { flex: 3; }
+.kmbtl-form-group--btn     { flex: 0 0 auto; }
+
+.kmbtl-form-group label {
+	display: block;
+	margin-bottom: 5px;
+	font-weight: 600;
+	font-size: 13px;
+}
+
+.kmbtl-input,
+.kmbtl-select {
+	width: 100%;
+	padding: 7px 10px;
+	border: 1px solid #ccc;
+	border-radius: 4px;
+	font-size: 13px;
+	box-sizing: border-box;
+}
+
+.kmbtl-input:focus,
+.kmbtl-select:focus {
+	border-color: #2271b1;
+	box-shadow: 0 0 0 1px #2271b1;
+	outline: none;
+}
+
+/* Rules list */
+.kmbtl-rules-list {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+.kmbtl-rule-item {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 14px 16px;
+	background: #f8f9fa;
+	border: 1px solid #e2e8f0;
+	border-radius: 6px;
+	gap: 10px;
+}
+
+.kmbtl-rule-content {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	flex: 1;
+	min-width: 0;
+}
+
+.kmbtl-rule-keyword strong {
+	color: #2271b1;
+	font-size: 13px;
+}
+
+.kmbtl-rule-arrow {
+	font-size: 18px;
+	color: #999;
+	flex-shrink: 0;
+}
+
+.kmbtl-rule-target {
+	min-width: 0;
+}
+
+.kmbtl-rule-target a {
+	font-weight: 500;
+	text-decoration: none;
+	font-size: 13px;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	display: block;
+}
+
+.kmbtl-rule-target small {
+	display: block;
+	color: #999;
+	font-size: 11px;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.kmbtl-rule-actions {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	flex-shrink: 0;
+}
+
+/* Usage badge */
+.kmbtl-rule-count {
+	background: #e0f2fe;
+	color: #0369a1;
+	padding: 3px 11px;
+	border-radius: 12px;
+	font-size: 12px;
+	font-weight: 600;
+	border: none;
+	cursor: pointer;
+	transition: background .15s, color .15s;
+	white-space: nowrap;
+}
+
+.kmbtl-rule-count.kmbtl-view-posts:hover {
+	background: #0369a1;
+	color: #fff;
+}
+
+.kmbtl-rule-count-zero {
+	background: #f0f0f0;
+	color: #aaa;
+	padding: 3px 11px;
+	border-radius: 12px;
+	font-size: 12px;
+	font-weight: 600;
+	display: inline-block;
+}
+
+/* Empty state */
+.kmbtl-empty-state {
+	text-align: center;
+	padding: 40px;
+	color: #666;
+}
+
+/* Suggestions */
+.kmbtl-suggestion-item {
+	padding: 10px 0;
+	border-bottom: 1px solid #eee;
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	font-size: 13px;
+}
+
+.kmbtl-suggestion-item:last-child {
+	border-bottom: none;
+}
+
+/* Bulk actions */
+.kmbtl-bulk-actions {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+/* Progress bar */
+.kmbtl-progress-info {
+	display: flex;
+	justify-content: space-between;
+	margin-bottom: 6px;
+	font-size: 13px;
+	font-weight: 600;
+	color: #333;
+}
+
+.kmbtl-progress-bar-outer {
+	width: 100%;
+	background: #e5e7eb;
+	border-radius: 8px;
+	height: 18px;
+	overflow: hidden;
+}
+
+.kmbtl-progress-bar-inner {
+	height: 100%;
+	width: 0;
+	background: linear-gradient(90deg, #2271b1, #4f9cf9);
+	border-radius: 8px;
+	transition: width .3s ease;
+}
+
+.kmbtl-progress-log {
+	margin-top: 10px;
+	max-height: 150px;
+	overflow-y: auto;
+	font-size: 12px;
+	background: #f8f9fa;
+	border: 1px solid #e0e0e0;
+	border-radius: 4px;
+	padding: 8px;
+}
+
+.kmbtl-progress-log div {
+	padding: 2px 0;
+	border-bottom: 1px solid #eee;
+}
+
+.kmbtl-progress-log div:last-child { border-bottom: none; }
+
+.kmbtl-log-linked { color: #166534; }
+.kmbtl-log-skip   { color: #9ca3af; }
+
+/* Results */
+.kmbtl-result-success {
+	background: #dcfce7;
+	color: #166534;
+	padding: 12px 15px;
+	border-radius: 6px;
+	border: 1px solid #bbf7d0;
+	font-size: 13px;
+}
+
+.kmbtl-result-error {
+	background: #fee2e2;
+	color: #991b1b;
+	padding: 12px 15px;
+	border-radius: 6px;
+	border: 1px solid #fecaca;
+	font-size: 13px;
+}
+
+/* Modal */
+.kmbtl-modal-overlay {
+	position: fixed;
+	top: 0; left: 0; right: 0; bottom: 0;
+	background: rgba(0, 0, 0, .6);
+	z-index: 99999;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.kmbtl-modal {
+	background: #fff;
+	border-radius: 10px;
+	width: 620px;
+	max-width: 95vw;
+	max-height: 80vh;
+	display: flex;
+	flex-direction: column;
+	box-shadow: 0 10px 40px rgba(0, 0, 0, .25);
+}
+
+.kmbtl-modal-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 18px 24px;
+	border-bottom: 1px solid #eee;
+}
+
+.kmbtl-modal-header h3 {
+	margin: 0;
+	font-size: 15px;
+}
+
+.kmbtl-modal-close {
+	background: none;
+	border: none;
+	font-size: 22px;
+	cursor: pointer;
+	color: #666;
+	line-height: 1;
+	padding: 0;
+}
+
+.kmbtl-modal-close:hover { color: #c00; }
+
+.kmbtl-modal-body {
+	padding: 20px 24px;
+	overflow-y: auto;
+	flex: 1;
+}
+
+.kmbtl-modal-loading {
+	text-align: center;
+	padding: 30px;
+	color: #666;
+}
+
+.kmbtl-modal-post-list {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.kmbtl-modal-post-item {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 11px 14px;
+	background: #f8f9fa;
+	border: 1px solid #e2e8f0;
+	border-radius: 6px;
+	gap: 10px;
+}
+
+.kmbtl-post-type-badge {
+	font-size: 11px;
+	background: #e0f2fe;
+	color: #0369a1;
+	padding: 2px 8px;
+	border-radius: 10px;
+	white-space: nowrap;
+}
+
+.kmbtl-post-title {
+	font-weight: 500;
+	flex: 1;
+	font-size: 13px;
+}
+
+.kmbtl-post-actions {
+	display: flex;
+	gap: 6px;
+	flex-shrink: 0;
+}
+
+.kmbtl-modal-empty {
+	text-align: center;
+	padding: 30px;
+	color: #999;
+	font-size: 13px;
+}

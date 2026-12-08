@@ -1,0 +1,19 @@
+# Copyright (C) 2026 ADAD Design
+# This file is distributed under the same license as the Kombat Links plugin.
+# ADAD Design <contact@webdesign-profesional.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Kombat Links 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/kombat-links\n"
+"POT-Creation-Date: 2024-01-01 00:00:00+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2024-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"X-Generator: WP-CLI 2.9.0\n"
+"X-Domain: kombat-links\n"
